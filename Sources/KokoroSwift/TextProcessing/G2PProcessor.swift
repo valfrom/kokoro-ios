@@ -2,7 +2,7 @@
 //  Kokoro-tts-lib
 //
 import Foundation
-import MLXUtilsLibrary
+import MisakiSwift
 
 /// Errors that can occur during G2P (grapheme-to-phoneme) processing.
 enum G2PProcessorError : Error {

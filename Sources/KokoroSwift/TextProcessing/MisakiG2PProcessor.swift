@@ -5,7 +5,6 @@
 
 import Foundation
 import MisakiSwift
-import MLXUtilsLibrary
 
 /// A G2P processor that uses the MisakiSwift library for English phonemization.
 /// Requires the MisakiSwift framework to be available at compile time.

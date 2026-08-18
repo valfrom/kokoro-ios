@@ -6,7 +6,7 @@ import PackageDescription
 let package = Package(
   name: "KokoroSwift",
   platforms: [
-    .iOS(.v18), .macOS(.v15)
+    .iOS(.v16), .macOS(.v15)
   ],
   products: [
     .library(
@@ -16,10 +16,9 @@ let package = Package(
     ),
   ],
   dependencies: [
-    .package(url: "https://github.com/ml-explore/mlx-swift", exact: "0.30.2"),
+    .package(url: "https://github.com/valfrom/mlx-swift.git", branch: "eval-pause"),
     // .package(url: "https://github.com/mlalma/eSpeakNGSwift", from: "1.0.1"),
-    .package(url: "https://github.com/mlalma/MisakiSwift", exact: "1.0.6"),
-    .package(url: "https://github.com/mlalma/MLXUtilsLibrary.git", exact: "0.0.6")
+    .package(url: "https://github.com/valfrom/MisakiSwift", branch: "main")
   ],
   targets: [
     .target(
@@ -30,8 +29,7 @@ let package = Package(
         .product(name: "MLXRandom", package: "mlx-swift"),
         .product(name: "MLXFFT", package: "mlx-swift"),
         // .product(name: "eSpeakNGLib", package: "eSpeakNGSwift"),
-        .product(name: "MisakiSwift", package: "MisakiSwift"),
-        .product(name: "MLXUtilsLibrary", package: "MLXUtilsLibrary")
+        .product(name: "MisakiSwift", package: "MisakiSwift")
       ],
       resources: [
        .copy("../../Resources/")

@@ -14,7 +14,7 @@ Currently the library generates audio ~3.3 times faster than real-time on the re
 
 ## Requirements
 
-- iOS 18.0+
+- iOS 16.0+ for linking; use Kokoro APIs on iOS 18.0+
 - macOS 15.0+
 - (Other Apple platforms may work as well)
 
@@ -68,9 +68,8 @@ You'll need to provide your own Kokoro TTS model file due to its large size as w
 ## Dependencies
 
 This package depends on:
-- [MLX Swift](https://github.com/ml-explore/mlx-swift) - Apple's MLX framework for Swift
-- [MisakiSwift](https://github.com/mlalma/MisakiSwift) - G2P processor
-- [MLXUtilsLibrary](https://github.com/mlalma/MLXUtilsLibrary) - Utility library
+- [MLX Swift](https://github.com/valfrom/mlx-swift) - Apple's MLX framework for Swift
+- [MisakiSwift](https://github.com/valfrom/MisakiSwift) - G2P processor
 
 ## License
 

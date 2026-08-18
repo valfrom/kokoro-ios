@@ -4,7 +4,7 @@
 import Foundation
 import MLX
 import MLXNN
-import MLXUtilsLibrary
+import MisakiSwift
 
 class TimestampPredictor {
   private init() {}
